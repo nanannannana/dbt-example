@@ -1,0 +1,6 @@
+user_id,name,email,gender,created_at
+101,Alice,alice@gmail.com,F,2023-11-01
+102,Bob,bob@gmail.com,M,2023-11-15
+103,Carol,carol@gmail.com,F,2023-12-01
+104,Dave,dave@gmail.com,M,2023-12-20
+105,Eve,,F,2024-01-05

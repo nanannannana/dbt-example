@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: mart_revenue
+    columns:
+      - name: date
+        tests:
+          - not_null
+          - unique
+      - name: daily_amount
+        tests:
+          - not_null
+  
+  - name: mart_user_stats
+    columns:
+      - name: user_id
+        tests:
+          - not_null
+          - unique
+      - name: total_amount
+        tests:
+          - not_null
+
+  - name: mart_product_stats
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - unique
+

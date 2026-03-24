@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    dataset: "{{ env_var('DBT_DATASET') }}"
+    project: "{{ env_var('DBT_PROJECT_ID') }}"
+    tables:
+      - name: raw_orders
+      - name: raw_products
+      - name: raw_users
